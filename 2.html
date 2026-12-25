@@ -24,6 +24,461 @@ H5P.RequestQueue=function(n,t){function e(e){t.call(this),this.processingQueue=!
 /*!@license styles/h5p-core-button.css by Joubel and other contributors, licensed under GNU GENERAL PUBLIC LICENSE Version 3*/button.h5p-core-button,button.h5p-core-button:link,button.h5p-core-button:visited{font-family:"Open Sans",sans-serif;font-weight:600;font-size:1em;line-height:1.2;padding:.5em 1.25em;border-radius:2em;background:#2579c6;color:#fff;cursor:pointer;border:none;box-shadow:none;outline:0;display:inline-block;text-align:center;text-shadow:none;vertical-align:baseline;text-decoration:none;-webkit-transition:initial;transition:initial}button.h5p-core-button:focus{background:#1f67a8}button.h5p-core-button:hover{background:rgba(31,103,168,.83)}button.h5p-core-button:active{background:#104888}button.h5p-core-button:before{font-family:H5P;padding-right:.15em;font-size:1.5em;vertical-align:middle;line-height:.7}button.h5p-core-cancel-button,button.h5p-core-cancel-button:link,button.h5p-core-cancel-button:visited{border:none;background:0 0;color:#a00;margin-right:1em;font-size:1em;text-decoration:none;cursor:pointer}button.h5p-core-cancel-button:focus,button.h5p-core-cancel-button:hover{background:0 0;border:none;color:#e40000}
 /*!@license H5P.PersonalityQuiz-1.0/css/personalityQuiz.css by Lumenia AS licensed under MIT*/@import url(https://fonts.googleapis.com/css?family=Noto+Sans:400,700);@keyframes button-fill{from{background-position:100%;color:#3c3e40}to{background-position:0;color:#e9eff7}}@keyframes fade-in{from{opacity:0}to{opacity:1}}@keyframes fade-out{from{opacity:1}to{opacity:0}}.h5p-personality-quiz{font-weight:400;font-family:"Noto Sans",sans-serif;color:#3c3e40;border:none;box-sizing:border-box;margin:0;padding:0;text-transform:none;word-break:keep-all;-webkit-tap-highlight-color:transparent}.h5p-personality-quiz.h5p-personality-quiz-container{position:relative;height:100%;overflow:hidden;font-size:62.5%}.h5p-personality-quiz p{margin:0;color:#3c3e40;font-size:1.5em;line-height:1.4em;white-space:normal}h2.h5p-personality-quiz{margin:0}button.h5p-personality-quiz{font-size:2em;letter-spacing:0}.h5p-personality-quiz .h5p-personality-quiz-button{background:#e9eff7;color:#3c3e40;border-radius:5px;padding:.4em 1.5em;cursor:pointer;height:auto;border:none;line-height:1.5em;font-size:1.5em;box-shadow:unset;white-space:normal}.h5p-personality-quiz .h5p-personality-quiz-button:active{border:unset;transform:unset;box-shadow:unset}.h5p-personality-quiz .h5p-personality-quiz-button:focus{outline:0;box-shadow:unset;border:unset}.h5p-personality-quiz .h5p-personality-quiz-background{background-size:cover;background-position:50% 50%;background-repeat:no-repeat}.h5p-personality-quiz .h5p-personality-quiz-fade-in{animation-name:fade-in;animation-duration:1.2s}.h5p-personality-quiz .h5p-personality-quiz-fade-out{animation-name:fade-out;animation-duration:1s}.h5p-personality-quiz .h5p-personality-quiz-button-animate{animation-duration:.9s;animation-name:button-fill;animation-fill-mode:forwards}.h5p-personality-quiz .h5p-personality-quiz-slides{display:inline-block;height:100%;width:100%}.h5p-personality-quiz .h5p-personality-quiz-slide{height:100%;width:100%}.h5p-personality-quiz .h5p-personality-quiz-title-card{text-align:center;min-height:320px}.h5p-personality-quiz .h5p-personality-quiz-title-card-image{max-width:100%;height:auto}.h5p-personality-quiz .h5p-personality-quiz-title{position:absolute;top:0;width:100%;color:#3c3e40;background-color:rgba(233,239,247,.8);padding:1em 0;margin:0;text-align:center;font-size:2.4em}.h5p-personality-quiz .h5p-personality-quiz-start-button-wrapper{position:absolute;top:75%;width:100%;text-align:center}.h5p-personality-quiz .h5p-personality-quiz-question{height:100%;padding-top:2.8em;padding:2.8em .5em 0 .5em;box-sizing:border-box}.h5p-personality-quiz.h5p-personality-quiz-progressbar{width:calc(100% + 2px);background:#3c3e40;color:#fff;padding:.5em 0;position:absolute;top:0;left:-1px}.h5p-personality-quiz .h5p-personality-quiz-progress-text{color:#fff;margin-left:1em;font-size:1.2em}.h5p-personality-quiz .h5p-personality-quiz-question-wrapper{font-size:1.8em;text-align:center;margin-top:.5em;width:100%}.h5p-personality-quiz.h5p-personality-quiz-question-text{margin:.5em 0;text-align:center;font-size:1.8em}.h5p-personality-quiz .h5p-personality-quiz-question-image{max-height:30%;max-width:80%;margin:.5em auto;display:block}.h5p-personality-quiz .h5p-personality-quiz-answers-wrapper{text-align:center}.h5p-personality-quiz .h5p-personality-quiz-answers{display:inline-block;margin:0 auto;list-style:none;width:95%;text-align:center;height:100%;padding:0;line-height:1em}.h5p-personality-quiz .h5p-personality-quiz-answer{margin:.5em auto;width:80%;cursor:pointer;font-size:1.2em}.h5p-personality-quiz .h5p-personality-quiz-row{display:inline-block;width:100%}.h5p-personality-quiz .h5p-personality-quiz-column{display:inline-block;float:left;padding:.5em;cursor:pointer;box-sizing:border-box}.h5p-personality-quiz .h5p-personality-quiz-columns-2{width:50%}.h5p-personality-quiz .h5p-personality-quiz-columns-3{width:33.33%}.h5p-personality-quiz .h5p-personality-quiz-image-answers{list-style:none;line-height:1em}.h5p-personality-quiz .h5p-personality-quiz-image-answer-image{background-position:center;background-repeat:no-repeat;background-size:cover;border-radius:5px 5px 0 0}.h5p-personality-quiz .h5p-personality-quiz-image-answer-button{border-radius:0 0 5px 5px;padding:.5em .1em;margin:0;min-width:100%;box-sizing:border-box;font-size:1.2em;display:inline-block;width:inherit;vertical-align:middle}.h5p-personality-quiz-image-answer-button>p{margin:0;padding:0;font-size:1em;position:relative;top:50%;transform:translateY(-50%)}.h5p-personality-quiz .h5p-personality-quiz-personality-wrapper{text-align:center;padding:1em;height:calc(100% - 5em)}.h5p-personality-quiz .h5p-personality-quiz-personality{color:#3c3e40;width:80%;padding:1em;background-color:rgba(233,239,247,.8);margin:0 auto;border-radius:5px;position:relative;top:50%;transform:translateY(-50%)}.h5p-personality-quiz .h5p-personality-quiz-center-personality{position:relative;top:50%;transform:translateY(-50%)}.h5p-personality-quiz .h5p-personality-quiz-personality h2{margin:0;padding:.5em;color:#3c3e40;font-size:2em;text-align:left}.h5p-personality-quiz .h5p-personality-quiz-personality p{font-size:1.5em;margin:.5em;white-space:normal;line-height:1.4em;text-align:left}.h5p-personality-quiz .h5p-personality-quiz-retake-button{margin:.5em 1em}.h5p-personality-quiz .h5p-personality-quiz-retake-button-wrapper{display:inline-block;position:relative;width:100%;height:5em}.h5p-personality-quiz .h5p-personality-quiz-wheel-container{width:100%;height:100%;background-color:#fff}.h5p-personality-quiz .h5p-personality-quiz-wheel{position:relative;top:50%;transform:translateY(-50%)}.h5p-personality-quiz .h5p-personality-quiz-wheel-container{text-align:center;z-index:150}</style>
         
+        <style id="growthstory-plant-warmup-layout">
+/* GrowthStory – Plant warm-up: question layout only. */
+.h5p-personality-quiz-container:has(> .h5p-personality-quiz-progressbar:not([style*="display: none"])) {
+  height: 680px !important;
+}
+.h5p-personality-quiz .h5p-personality-quiz-question {
+  box-sizing: border-box;
+  padding: 34px 16px 18px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  text-align: center;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-question-image {
+  display: block;
+  width: min(100%, 600px);
+  height: auto;
+  max-height: none;
+  max-width: 100%;
+  margin: 0 auto 12px;
+  object-fit: contain;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-question-text {
+  font-size: clamp(19px, 2.2vw, 24px);
+  line-height: 1.35;
+  font-weight: 600;
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 16px;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answers {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-row {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 16px;
+  margin: 0 auto;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-column {
+  float: none;
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 360px;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-image {
+  width: 100%;
+  height: clamp(120px, 26vw, 208px) !important;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 0 auto;
+  width: 100%;
+  height: auto !important;
+  min-height: 76px;
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button > p {
+  position: static;
+  top: auto;
+  transform: none;
+  font-size: inherit;
+  line-height: inherit;
+}
+@media (max-width: 560px) {
+  .h5p-personality-quiz-container:has(> .h5p-personality-quiz-progressbar:not([style*="display: none"])) {
+    height: 760px !important;
+  }
+  .h5p-personality-quiz .h5p-personality-quiz-question {
+    padding: 34px 10px 14px;
+  }
+  .h5p-personality-quiz-question .h5p-personality-quiz-question-image {
+    margin-bottom: 10px;
+  }
+  .h5p-personality-quiz-question .h5p-personality-quiz-question-text {
+    font-size: 19px;
+    margin-bottom: 12px;
+  }
+  .h5p-personality-quiz-question .h5p-personality-quiz-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .h5p-personality-quiz-question .h5p-personality-quiz-column {
+    flex: none;
+    width: min(100%, 300px);
+  }
+  .h5p-personality-quiz-question .h5p-personality-quiz-image-answer-image {
+    height: 150px !important;
+  }
+  .h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button {
+    min-height: 58px;
+    font-size: 16px;
+    padding: 8px;
+  }
+}
+    </style>
+
+    <style id="growthstory-plant-result-layout">
+/* Only the completed personality result is restyled. */
+.h5p-personality-quiz-container:has(.h5p-personality-quiz-result .growthstory-result-ready) {
+  height: auto !important;
+  overflow: visible;
+}
+.h5p-personality-quiz-container:has(.h5p-personality-quiz-result .growthstory-result-ready) > .h5p-personality-quiz-slides,
+.h5p-personality-quiz-container:has(.h5p-personality-quiz-result .growthstory-result-ready) .h5p-personality-quiz-result {
+  height: auto;
+}
+.h5p-personality-quiz-result .h5p-personality-quiz-personality-wrapper {
+  height: auto;
+  box-sizing: border-box;
+  padding: 12px 16px 0;
+}
+.h5p-personality-quiz-result .h5p-personality-quiz-personality.growthstory-result-ready {
+  position: static;
+  transform: none;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: 20px 28px;
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 28px;
+  box-sizing: border-box;
+  background: #faf7ed;
+  color: #26382c;
+  border: 1px solid #e0e5d7;
+  border-radius: 18px;
+  text-align: left;
+}
+.h5p-personality-quiz-result .growthstory-result-ready > h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0 0 10px;
+  font-size: clamp(24px, 3.2vw, 34px);
+  font-weight: 700;
+  color: #344b34;
+  line-height: 1.22;
+  text-align: center;
+}
+.h5p-personality-quiz-result .growthstory-result-ready > .h5p-personality-quiz-result-image {
+  width: 100%;
+  height: auto !important;
+  max-height: 350px;
+  object-fit: contain;
+  object-position: center top;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+}
+.growthstory-result-copy { display: grid; gap: 16px; min-width: 0; }
+.h5p-personality-quiz-result .growthstory-result-copy h3 {
+  margin: 0 0 8px;
+  padding: 0;
+  color: #344b34;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.h5p-personality-quiz-result .growthstory-result-copy p {
+  font-size: 16px;
+  line-height: 1.58;
+  color: #303b30;
+  text-align: left;
+  margin: 0;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.h5p-personality-quiz-result .growthstory-result-copy p + p { margin-top: 10px; }
+.growthstory-result-biology {
+  padding: 17px 19px;
+  background: #e4ecdc;
+  border-radius: 12px;
+  border: 1px solid #d5dfcd;
+}
+.h5p-personality-quiz-result .growthstory-result-biology strong { font-weight: 700; color: #2b4531; }
+.h5p-personality-quiz-result .h5p-personality-quiz-retake-button-wrapper {
+  display: flex;
+  justify-content: center;
+  height: auto;
+  padding: 16px 12px 20px;
+  box-sizing: border-box;
+}
+.h5p-personality-quiz-result .h5p-personality-quiz-retake-button {
+  border-left: 0 !important;
+  background-image: linear-gradient(to right, #344b34 50%, #536b46 50%) !important;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 10px 22px;
+  margin: 0;
+  border-radius: 24px;
+}
+.h5p-personality-quiz-result .h5p-personality-quiz-retake-button:focus-visible {
+  outline: 3px solid #6c8058;
+  outline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .h5p-personality-quiz-result .h5p-personality-quiz-personality-wrapper { padding: 10px 4px 0; }
+  .h5p-personality-quiz-result .h5p-personality-quiz-personality.growthstory-result-ready {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 18px;
+  }
+  .h5p-personality-quiz-result .growthstory-result-ready > h2 { font-size: 25px; padding-bottom: 0; }
+  .h5p-personality-quiz-result .growthstory-result-ready > .h5p-personality-quiz-result-image {
+    width: auto;
+    max-width: 100%;
+    max-height: 250px;
+  }
+  .growthstory-result-biology { padding: 14px; }
+}
+</style>
+<script id="growthstory-plant-result-presentation">
+/* Enhance only the H5P-generated result card; never change quiz data or events. */
+(function () {
+  'use strict';
+  const selector = '.h5p-personality-quiz-result .h5p-personality-quiz-personality';
+  const terms = /(annual plants|perennial plants|limited growth|unlimited growth|life cycle|one growing season|single sigmoid growth curve|series of smaller sigmoid growth curves|reproduce for many years)/gi;
+
+  function paragraph(text, highlight) {
+    const p = document.createElement('p');
+    if (!highlight) {
+      p.textContent = text;
+      return p;
+    }
+    text.split(terms).forEach((part, i) => {
+      if (!part) return;
+      if (i % 2) {
+        const strong = document.createElement('strong');
+        strong.textContent = part;
+        p.appendChild(strong);
+      } else {
+        p.appendChild(document.createTextNode(part));
+      }
+    });
+    return p;
+  }
+
+  function enhance(card) {
+    if (card.classList.contains('growthstory-result-ready')) return;
+    const source = Array.from(card.children).find(el => el.tagName === 'P');
+    if (!source) return;
+    const original = source.textContent;
+    const parts = original.split(/\r?\n\s*\r?\n/);
+    if (parts.length !== 3 || !parts[1].startsWith('Biology connection:')) return;
+
+    const copy = document.createElement('div');
+    copy.className = 'growthstory-result-copy';
+    const personality = document.createElement('section');
+    personality.className = 'growthstory-result-personality';
+    const title = document.createElement('h3');
+    title.textContent = 'Your Personality';
+    personality.appendChild(title);
+    personality.appendChild(paragraph(parts[0], false));
+
+    const biology = document.createElement('section');
+    biology.className = 'growthstory-result-biology';
+    const biologyTitle = document.createElement('h3');
+    biologyTitle.textContent = 'Biology connection:';
+    biology.appendChild(biologyTitle);
+    biology.appendChild(paragraph(parts[1].slice('Biology connection:'.length).trimStart(), true));
+    biology.appendChild(paragraph(parts[2], false));
+
+    copy.appendChild(personality);
+    copy.appendChild(biology);
+    source.replaceWith(copy);
+    card.classList.add('growthstory-result-ready');
+  }
+
+  function scan() { document.querySelectorAll(selector).forEach(enhance); }
+  function start() {
+    scan();
+    new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
+</script>
+
+    <style id="growthstory-plant-start-layout">
+/* Starting screen only. Keep H5P's native slide transitions and Start control. */
+.h5p-personality-quiz-container:has(.growthstory-start-ready:not([style*="display: none"])) {
+  height: auto !important;
+  overflow: visible;
+}
+.h5p-personality-quiz-container:has(.growthstory-start-ready:not([style*="display: none"])) > .h5p-personality-quiz-slides {
+  height: auto;
+}
+.h5p-personality-quiz-container:has(.growthstory-start-ready:not([style*="display: none"])) .h5p-personality-quiz-slide:not(.h5p-personality-quiz-title-card) {
+  display: none !important;
+}
+.h5p-personality-quiz-title-card.growthstory-start-ready {
+  background-image: none !important;
+  background-color: #faf7ed;
+  color: #26382c;
+  width: min(100%, 880px);
+  height: auto;
+  min-height: 0;
+  box-sizing: border-box;
+  margin: 12px auto;
+  padding: 29px 32px 27px;
+  border: 1px solid #e0e5d7;
+  border-radius: 18px;
+  text-align: center;
+}
+.growthstory-start-ready .h5p-personality-quiz-title-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  height: auto;
+}
+.growthstory-start-ready .h5p-personality-quiz-title {
+  position: static;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: #344b34;
+  font-size: clamp(24px, 3.2vw, 34px);
+  font-weight: 700;
+  line-height: 1.22;
+  text-align: center;
+  white-space: normal;
+}
+.growthstory-start-ready .growthstory-start-intro {
+  margin: 0;
+  color: #465b46;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+.growthstory-start-ready .growthstory-start-collage {
+  display: block;
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 12 / 5;
+  object-fit: contain;
+  transform: translateY(-21.5%);
+}
+.growthstory-start-ready .growthstory-start-frame {
+  position: relative;
+  width: 100%;
+  max-width: 780px;
+  aspect-ratio: 2400 / 539;
+  overflow: hidden;
+  border-radius: 12px;
+  margin: 4px auto 0;
+}
+.growthstory-start-ready .growthstory-start-count {
+  margin: 0;
+  color: #465b46;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.growthstory-start-ready .h5p-personality-quiz-start-button-wrapper {
+  position: static;
+  width: auto;
+  text-align: center;
+}
+.growthstory-start-ready .h5p-personality-quiz-start-button {
+  border-left: 0 !important;
+  background-image: linear-gradient(to right, #344b34 50%, #536b46 50%) !important;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  min-height: 48px;
+  min-width: 160px;
+  padding: 12px 24px;
+  border-radius: 24px;
+}
+.growthstory-start-ready .h5p-personality-quiz-start-button:focus-visible {
+  outline: 3px solid #6c8058;
+  outline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .h5p-personality-quiz-title-card.growthstory-start-ready {
+    padding: 23px 16px;
+    margin: 10px auto;
+  }
+  .growthstory-start-ready .h5p-personality-quiz-title-card-wrapper { gap: 13px; }
+  .growthstory-start-ready .h5p-personality-quiz-title { font-size: 25px; }
+  .growthstory-start-ready .growthstory-start-intro { font-size: 15px; }
+}
+</style>
+<script id="growthstory-plant-start-presentation">
+/* Present the existing title image as an uncropped, accessible photograph.
+   The original H5P button and event listeners remain untouched. */
+(function () {
+  'use strict';
+  const selector = '.h5p-personality-quiz-title-card';
+  function enhance(card) {
+    if (card.classList.contains('growthstory-start-ready')) return;
+    const wrapper = card.querySelector('.h5p-personality-quiz-title-card-wrapper');
+    const button = card.querySelector('.h5p-personality-quiz-start-button-wrapper');
+    const title = card.querySelector('.h5p-personality-quiz-title');
+    const match = /^url\(["']?(.*?)["']?\)$/.exec(card.style.backgroundImage);
+    if (!wrapper || !button || !title || !match) return;
+    const intro = document.createElement('p');
+    intro.className = 'growthstory-start-intro';
+    intro.textContent = 'Every plant has its own way of growing. Discover yours.';
+    const image = document.createElement('img');
+    image.className = 'growthstory-start-collage';
+    image.alt = 'Corn, pea, woody tree, Hibiscus sp.';
+    image.src = match[1];
+    image.width = 2400;
+    image.height = 1000;
+    const count = document.createElement('p');
+    count.className = 'growthstory-start-count';
+    const total = card.closest('.h5p-personality-quiz-container').querySelectorAll('.h5p-personality-quiz-question').length;
+    count.textContent = total + (total === 1 ? ' question' : ' questions');
+    wrapper.insertBefore(intro, button);
+    const frame = document.createElement('div');
+    frame.className = 'growthstory-start-frame';
+    frame.appendChild(image);
+    wrapper.insertBefore(frame, button);
+    wrapper.insertBefore(count, button);
+    card.classList.add('growthstory-start-ready');
+  }
+  function scan() { document.querySelectorAll(selector).forEach(enhance); }
+  function start() {
+    scan();
+    new MutationObserver(scan).observe(document.body, {childList: true, subtree: true});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once:true});
+  else start();
+})();
+</script>
+
     </head>
     <body>
         <div style="margin: 20px 20px;display: flex; justify-content: center;">
