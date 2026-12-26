@@ -758,3 +758,15 @@ body { background: #e7eee1; min-height: 100vh; }
   else init();
 })();
 </script>
+
+<style id="growthstory-botanical-result-image-frame">
+/* Constrain the image element to its natural aspect ratio so the outline
+   follows the actual photograph, not the empty letterbox space. */
+.h5p-personality-quiz-result .growthstory-result-ready > .h5p-personality-quiz-result-image {
+  width: auto;
+  max-width: 100%;
+  height: auto !important;
+  object-fit: contain;
+  justify-self: center;
+}
+</style>
