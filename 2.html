@@ -697,3 +697,64 @@ body { background: #e7eee1; min-height: 100vh; }
   .h5p-personality-quiz-result .growthstory-result-ready > h2 { margin: 0 -18px; padding: 19px 14px; }
 }
 </style>
+
+<style id="growthstory-botanical-dashboard-navigation">
+.h5p-personality-quiz-result .h5p-personality-quiz-retake-button-wrapper {
+  align-items:center; flex-wrap:wrap; gap:12px;
+}
+.h5p-personality-quiz-result .botanical-dashboard-link {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  box-sizing:border-box; min-height:44px; padding:11px 22px;
+  border:1px solid var(--plant-trim); border-radius:999px;
+  background:var(--plant-cream); color:var(--plant-forest);
+  font:inherit; font-size:16px; font-weight:700; line-height:1.25;
+  text-decoration:none; transition:background-color .15s,color .15s;
+}
+.h5p-personality-quiz-result .botanical-dashboard-icon {
+  font-family:Arial,sans-serif; font-size:23px; line-height:1;
+}
+.h5p-personality-quiz-result .botanical-dashboard-link:hover {
+  background:var(--plant-sage); color:var(--plant-forest);
+}
+.h5p-personality-quiz-result .botanical-dashboard-link:focus-visible {
+  outline:3px solid var(--plant-forest); outline-offset:3px;
+}
+@media(max-width:480px) {
+  .h5p-personality-quiz-result .h5p-personality-quiz-retake-button-wrapper {
+    flex-direction:column; gap:10px;
+  }
+  .h5p-personality-quiz-result .botanical-dashboard-link,
+  .h5p-personality-quiz-result .h5p-personality-quiz-retake-button {
+    width:min(100%,240px);
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .h5p-personality-quiz-result .botanical-dashboard-link { transition:none; }
+}
+</style>
+<script id="growthstory-botanical-dashboard-navigation-script">
+(function(){
+  'use strict';
+  function addDashboardLink(){
+    document.querySelectorAll('.h5p-personality-quiz-result .h5p-personality-quiz-retake-button-wrapper').forEach(function(wrapper){
+      if(wrapper.querySelector('.botanical-dashboard-link') || !wrapper.closest('.h5p-personality-quiz-result').querySelector('.growthstory-result-ready')) return;
+      var link=document.createElement('a');
+      link.className='botanical-dashboard-link';
+      link.href='index.html';
+      var icon=document.createElement('span');
+      icon.className='botanical-dashboard-icon';
+      icon.setAttribute('aria-hidden','true');
+      icon.textContent='\u2302';
+      link.appendChild(icon);
+      link.appendChild(document.createTextNode('Back to Dashboard'));
+      wrapper.appendChild(link);
+    });
+  }
+  function init(){
+    addDashboardLink();
+    new MutationObserver(addDashboardLink).observe(document.body,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+  else init();
+})();
+</script>
