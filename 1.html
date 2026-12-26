@@ -85,5 +85,341 @@ H5P.RequestQueue=function(n,t){function e(e){t.call(this),this.processingQueue=!
                 style="max-width:1100px;"
                 class="h5p-content lag" data-content-id="2809939950"></div>        
         </div>        
-    </body>
+    <style id="growthstory-wonderland-theme">
+/* Activity 1 — original H5P quiz, Wonderland presentation layer. */
+.h5p-personality-quiz-container {
+  --wonder-cream: #fbf5e8;
+  --wonder-forest: #344b34;
+  --wonder-sage: #536b46;
+  --wonder-gold: #c5a15c;
+  --wonder-border: #ded4b9;
+  --wonder-neutral: #f2ead8;
+  --wonder-ink: #28382c;
+}
+.h5p-personality-quiz-container:has(.wonderland-start:not([style*="display: none"])),
+.h5p-personality-quiz-container:has(> .h5p-personality-quiz-progressbar:not([style*="display: none"])),
+.h5p-personality-quiz-container:has(.wonderland-result) {
+  height: auto !important; overflow: visible;
+}
+.h5p-personality-quiz-container:has(.wonderland-start:not([style*="display: none"])) > .h5p-personality-quiz-slides,
+.h5p-personality-quiz-container:has(> .h5p-personality-quiz-progressbar:not([style*="display: none"])) > .h5p-personality-quiz-slides,
+.h5p-personality-quiz-container:has(.wonderland-result) > .h5p-personality-quiz-slides {
+  height: auto;
+}
+.h5p-personality-quiz-container:has(.wonderland-start:not([style*="display: none"])) .h5p-personality-quiz-slide:not(.h5p-personality-quiz-title-card),
+.h5p-personality-quiz-container:has(> .h5p-personality-quiz-progressbar:not([style*="display: none"])) .h5p-personality-quiz-slides > .h5p-personality-quiz-question:not([style*="display: none"]) ~ .h5p-personality-quiz-slide {
+  display: none !important;
+}
+.h5p-personality-quiz-title-card.wonderland-start,
+.h5p-personality-quiz-container:has(> .h5p-personality-quiz-progressbar:not([style*="display: none"])),
+.h5p-personality-quiz-result .h5p-personality-quiz-personality.wonderland-result {
+  width: min(100%, 880px); box-sizing: border-box; margin: 12px auto;
+  border: 1px solid var(--wonder-border); border-radius: 18px;
+  background: var(--wonder-cream); color: var(--wonder-ink);
+}
+.h5p-personality-quiz-title-card.wonderland-start {
+  background-image: none !important; height: auto; min-height: 0; padding: 28px 30px;
+}
+.wonderland-start .h5p-personality-quiz-title-card-wrapper { display:flex; flex-direction:column; align-items:center; gap:15px; width:100%; height:auto; }
+.wonderland-start .h5p-personality-quiz-title {
+  position:static; width:auto; background:none; padding:0; margin:0; color:var(--wonder-forest);
+  font-size:clamp(24px,3.2vw,34px); font-weight:700; line-height:1.22; text-align:center;
+}
+.wonderland-start .wonderland-intro { font-size:16px; line-height:1.5; color:#465b46; margin:0; text-align:center; }
+.wonderland-start .wonderland-hero { display:block; width:100%; max-width:780px; height:auto; border-radius:12px; margin:2px auto 0; }
+.wonderland-start .wonderland-count { color:#465b46; font-size:14px; font-weight:600; margin:0; }
+.wonderland-start .h5p-personality-quiz-start-button-wrapper { position:static; width:auto; }
+.wonderland-start .h5p-personality-quiz-start-button,
+.wonderland-result-shell .h5p-personality-quiz-retake-button {
+  border-left:0 !important; background-image:linear-gradient(to right,var(--wonder-forest) 50%,var(--wonder-sage) 50%) !important;
+  color:#fff; font-size:17px; font-weight:600; min-height:48px; min-width:160px; padding:11px 24px; border-radius:24px; margin:0;
+}
+.h5p-personality-quiz-container > .h5p-personality-quiz-progressbar {
+  box-sizing:border-box; top:18px; left:28px; width:calc(100% - 56px); padding:7px 13px; border-radius:20px;
+  background-image:linear-gradient(to right,var(--wonder-forest) 50%,var(--wonder-sage) 50%) !important; z-index:1;
+}
+.h5p-personality-quiz-container > .h5p-personality-quiz-progressbar .h5p-personality-quiz-progress-text { color:#fff; margin:0; font-weight:600; font-size:13px; line-height:1.4; text-align:center; }
+.h5p-personality-quiz .h5p-personality-quiz-question {
+  box-sizing:border-box; height:auto; padding:65px 28px 28px; overflow:visible; text-align:center;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-question-image {
+  display:block; width:min(100%,620px); max-width:100%; max-height:none; height:auto; object-fit:contain; border-radius:12px; margin:0 auto 18px;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-question-text {
+  color:var(--wonder-forest); font-size:clamp(20px,2.4vw,28px); font-weight:700; line-height:1.3;
+  margin:0 auto 20px; max-width:740px; white-space:normal; overflow-wrap:break-word;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answers { width:100%; margin:0 auto; padding:0; list-style:none; }
+.h5p-personality-quiz-question .h5p-personality-quiz-row { display:flex; justify-content:center; align-items:stretch; gap:18px; margin:0 auto; }
+.h5p-personality-quiz-question .h5p-personality-quiz-column {
+  float:none; display:flex; flex-direction:column; flex:0 1 355px; min-width:0; width:auto; padding:0;
+  border:1px solid var(--wonder-border); border-radius:14px; background:var(--wonder-neutral); overflow:hidden;
+  transition:box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-image {
+  width:100%; height:clamp(115px,25vw,160px) !important; background-size:contain; background-position:center; background-repeat:no-repeat; border-radius:12px 12px 0 0;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button {
+  box-sizing:border-box; display:flex; align-items:center; justify-content:center; flex:1 0 auto; width:100%;
+  height:auto !important; min-height:72px; margin:0; padding:12px 14px; border-left:0 !important; border-radius:0 0 12px 12px;
+  background-image:linear-gradient(to right,var(--wonder-forest) 50%,var(--wonder-neutral) 50%) !important;
+  color:var(--wonder-ink); font-weight:600; font-size:16px; line-height:1.45; text-align:center; white-space:normal; overflow-wrap:break-word;
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button > p { position:static; top:auto; transform:none; font-size:inherit; line-height:inherit; }
+@media (hover:hover) and (pointer:fine) {
+  .h5p-personality-quiz-question .h5p-personality-quiz-column:hover { border-color:var(--wonder-gold); box-shadow:0 5px 14px #634b2824; transform:translateY(-2px); }
+}
+.wonderland-start button:focus-visible, .wonderland-result-shell button:focus-visible,
+.h5p-personality-quiz-question .h5p-personality-quiz-column:focus-visible,
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button:focus-visible { outline:3px solid var(--wonder-sage); outline-offset:3px; }
+.h5p-personality-quiz-result.wonderland-result-shell { height:auto; }
+.wonderland-result-shell .h5p-personality-quiz-personality-wrapper { height:auto; padding:0 4px; }
+.h5p-personality-quiz-result .h5p-personality-quiz-personality.wonderland-result {
+  --result-accent:#802f40; --result-tint:#f1dee2;
+  position:static; transform:none; display:grid; gap:18px; padding:28px; text-align:center;
+}
+.h5p-personality-quiz-result .h5p-personality-quiz-personality.wonderland-result.wonderland-alice { --result-accent:#283f5d; --result-tint:#dce7f2; }
+.wonderland-result > h2 { color:var(--result-accent) !important; font-size:clamp(24px,3.2vw,34px) !important; line-height:1.22; font-weight:700; text-align:center !important; padding:0 !important; margin:0 !important; }
+.wonderland-result > .h5p-personality-quiz-result-image { display:block; width:100%; max-width:780px; height:auto !important; object-fit:contain; border-radius:12px; margin:0 auto; }
+.wonderland-result .wonderland-copy { display:grid; gap:12px; text-align:left; }
+.wonderland-result .wonderland-personality, .wonderland-result .wonderland-biology { padding:16px 18px; border-radius:12px; }
+.wonderland-result .wonderland-personality { background:#fffaf1; border:1px solid var(--wonder-border); }
+.wonderland-result .wonderland-biology { background:var(--result-tint); border:1px solid var(--wonder-border); }
+.wonderland-result h3 { font-size:19px; font-weight:700; color:var(--result-accent); margin:0 0 7px; line-height:1.3; }
+.wonderland-result .wonderland-copy p { font-size:16px; color:var(--wonder-ink); line-height:1.55; margin:0; white-space:normal; overflow-wrap:break-word; }
+.wonderland-result .wonderland-copy p + p { margin-top:9px; }
+.wonderland-result strong { color:var(--result-accent); font-weight:700; }
+.wonderland-result-shell .h5p-personality-quiz-retake-button-wrapper { display:flex; height:auto; justify-content:center; padding:4px 12px 20px; box-sizing:border-box; }
+.wonderland-result-shell .h5p-personality-quiz-retake-button { min-width:160px; min-height:44px; font-size:16px; }
+@media(max-width:640px) {
+  .h5p-personality-quiz-title-card.wonderland-start { padding:23px 16px; }
+  .wonderland-start .h5p-personality-quiz-title { font-size:25px; }
+  .wonderland-start .wonderland-intro { font-size:15px; }
+  .h5p-personality-quiz-container > .h5p-personality-quiz-progressbar { left:16px; top:15px; width:calc(100% - 32px); }
+  .h5p-personality-quiz .h5p-personality-quiz-question { padding:58px 16px 20px; }
+  .h5p-personality-quiz-question .h5p-personality-quiz-question-image { margin-bottom:15px; }
+  .h5p-personality-quiz-question .h5p-personality-quiz-question-text { font-size:21px; margin-bottom:16px; }
+  .h5p-personality-quiz-question .h5p-personality-quiz-row { flex-direction:column; align-items:center; gap:14px; }
+  .h5p-personality-quiz-question .h5p-personality-quiz-column { flex:none; width:min(100%,340px); }
+  .h5p-personality-quiz-question .h5p-personality-quiz-image-answer-image { height:clamp(105px,36vw,160px) !important; }
+  .h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button { min-height:60px; padding:10px 12px; }
+  .h5p-personality-quiz-result .h5p-personality-quiz-personality.wonderland-result { gap:14px; padding:18px; }
+  .wonderland-result .wonderland-personality,.wonderland-result .wonderland-biology { padding:13px; }
+}
+@media(prefers-reduced-motion:reduce){ .h5p-personality-quiz-question .h5p-personality-quiz-column {transition:none;} }
+</style>
+<script id="growthstory-wonderland-presentation">
+(function(){
+ 'use strict';
+ function startCard(card){
+   if(card.classList.contains('wonderland-start')) return;
+   const wrapper=card.querySelector('.h5p-personality-quiz-title-card-wrapper');
+   const button=card.querySelector('.h5p-personality-quiz-start-button-wrapper');
+   const match=/^url\(["']?(.*?)["']?\)$/.exec(card.style.backgroundImage);
+   if(!wrapper||!button||!match)return;
+   const intro=document.createElement('p');
+   intro.className='wonderland-intro';
+   intro.textContent='Not everything grows in the same proportion. Discover your growth pattern.';
+   const im=document.createElement('img'); im.className='wonderland-hero'; im.src=match[1];
+   im.alt='The Red Queen and Alice in a Wonderland garden'; 
+   const count=document.createElement('p');count.className='wonderland-count';
+   count.textContent=card.closest('.h5p-personality-quiz-container').querySelectorAll('.h5p-personality-quiz-question').length+' questions';
+   wrapper.insertBefore(intro,button);wrapper.insertBefore(im,button);wrapper.insertBefore(count,button);
+   card.classList.add('wonderland-start');
+ }
+ function section(cls,label,text,highlight){
+   const s=document.createElement('section');s.className=cls;
+   const h=document.createElement('h3');h.textContent=label;s.appendChild(h);
+   text.split(/\r?\n\s*\r?\n/).forEach(v=>{
+     const p=document.createElement('p');
+     if(highlight) v.split(/(isometric growth|allometric growth|different relative rates|same relative rate|body proportions)/gi).forEach((t,i)=>{
+       if(i%2){const strong=document.createElement('strong');strong.textContent=t;p.appendChild(strong);}
+       else p.appendChild(document.createTextNode(t));
+     });else p.textContent=v;
+     s.appendChild(p);
+   });
+   return s;
+ }
+ function resultCard(card){
+   if(card.classList.contains('wonderland-result')) return;
+   const title=card.querySelector('h2'),p=Array.from(card.children).find(e=>e.tagName==='P');
+   if(!title||!p) return;
+   const text=p.textContent,split=text.indexOf('! ');
+   if(split<0)return;
+   const copy=document.createElement('div');copy.className='wonderland-copy';
+   copy.appendChild(section('wonderland-personality','Your Personality',text.slice(0,split+1),false));
+   copy.appendChild(section('wonderland-biology','Biology connection:',text.slice(split+2),true));
+   p.replaceWith(copy); card.classList.add('wonderland-result');
+   if(/Alice/i.test(title.textContent))card.classList.add('wonderland-alice');
+   card.closest('.h5p-personality-quiz-result').classList.add('wonderland-result-shell');
+ }
+ function scan(){document.querySelectorAll('.h5p-personality-quiz-title-card').forEach(startCard);document.querySelectorAll('.h5p-personality-quiz-result .h5p-personality-quiz-personality').forEach(resultCard);}
+ function init(){scan();new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+
+<style id="growthstory-wonderland-royal-palette">
+/* The Wonderland chapter is intentionally distinct from the Botanical chapter. */
+body { background: #f5e9e7; }
+.h5p-content, .h5p-container.h5p-standalone { background: transparent !important; }
+.h5p-personality-quiz-container {
+  --wonder-cream: #fbf5e8;
+  --wonder-burgundy: #802f40;
+  --wonder-wine: #5f2130;
+  --wonder-navy: #283f5d;
+  --wonder-gold: #c5a15c;
+  --wonder-border: #c5a15c;
+  --wonder-neutral: #dce7f2;
+  --wonder-rose: #f1dee2;
+  --wonder-ink: #283f5d;
+}
+.h5p-personality-quiz-title-card.wonderland-start,
+.h5p-personality-quiz-container:has(> .h5p-personality-quiz-progressbar:not([style*="display: none"])),
+.h5p-personality-quiz-result .h5p-personality-quiz-personality.wonderland-result {
+  border: 2px solid var(--wonder-gold);
+  box-shadow: 0 5px 18px #802f4010;
+}
+.h5p-personality-quiz-title-card.wonderland-start {
+  background: var(--wonder-cream);
+  padding: 0 26px 26px;
+  overflow: hidden;
+}
+.wonderland-start .h5p-personality-quiz-title-card-wrapper { gap: 17px; }
+.wonderland-start .h5p-personality-quiz-title {
+  box-sizing: border-box;
+  width: calc(100% + 52px);
+  align-self: center;
+  padding: 24px 24px 22px;
+  color: #fbf5e8;
+  background: var(--wonder-burgundy);
+  border-bottom: 3px solid var(--wonder-gold);
+}
+.wonderland-start .wonderland-intro {
+  box-sizing: border-box;
+  width: 100%;
+  background: var(--wonder-rose);
+  color: var(--wonder-navy);
+  border-radius: 10px;
+  padding: 11px 15px;
+}
+.wonderland-start .wonderland-hero {
+  box-sizing: border-box;
+  border: 2px solid var(--wonder-gold);
+}
+.wonderland-start .wonderland-count { color: var(--wonder-navy); }
+.wonderland-start .h5p-personality-quiz-start-button,
+.wonderland-result-shell .h5p-personality-quiz-retake-button {
+  background-image: linear-gradient(to right,var(--wonder-wine) 50%,var(--wonder-burgundy) 50%) !important;
+  border: 1px solid var(--wonder-gold) !important;
+  color: #fff;
+}
+.h5p-personality-quiz-container > .h5p-personality-quiz-progressbar {
+  background-image: linear-gradient(to right,var(--wonder-burgundy) 50%,var(--wonder-navy) 50%) !important;
+  box-shadow: inset 0 0 0 1px var(--wonder-gold);
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-question-text { color: var(--wonder-burgundy); }
+.h5p-personality-quiz-question .h5p-personality-quiz-question-image { box-sizing:border-box; border:2px solid var(--wonder-gold); }
+.h5p-personality-quiz-question .h5p-personality-quiz-column {
+  border-color: var(--wonder-gold);
+  background: var(--wonder-neutral);
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button {
+  background-image: linear-gradient(to right,var(--wonder-navy) 50%,var(--wonder-neutral) 50%) !important;
+  color: var(--wonder-navy);
+}
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button.h5p-personality-quiz-button-animate { color:#fff; }
+@media (hover:hover) and (pointer:fine) {
+  .h5p-personality-quiz-question .h5p-personality-quiz-column:hover {
+    border-color: #99712e; box-shadow:0 5px 14px #802f4022;
+  }
+}
+.wonderland-start button:focus-visible,.wonderland-result-shell button:focus-visible,
+.h5p-personality-quiz-question .h5p-personality-quiz-column:focus-visible,
+.h5p-personality-quiz-question .h5p-personality-quiz-image-answer-button:focus-visible {
+  outline-color:var(--wonder-burgundy);
+}
+.h5p-personality-quiz-result .h5p-personality-quiz-personality.wonderland-result {
+  padding:0 26px 26px;
+  overflow:hidden;
+}
+.wonderland-result > h2 {
+  box-sizing:border-box; width:calc(100% + 52px); justify-self:center;
+  padding:23px 20px !important;
+  background:var(--result-accent); color:#fbf5e8 !important;
+  border-bottom:3px solid var(--wonder-gold);
+}
+.wonderland-result > .h5p-personality-quiz-result-image { box-sizing:border-box; border:2px solid var(--wonder-gold); }
+.wonderland-result .wonderland-personality { border-color:#d9c7a4; }
+.wonderland-result .wonderland-biology { border-color:#d9c7a4; }
+.wonderland-result-shell:has(.wonderland-alice) .h5p-personality-quiz-retake-button {
+  background-image:linear-gradient(to right,#1b304a 50%,#283f5d 50%) !important;
+}
+@media(max-width:640px){
+  .h5p-personality-quiz-title-card.wonderland-start,
+  .h5p-personality-quiz-result .h5p-personality-quiz-personality.wonderland-result { padding:0 16px 20px; }
+  .wonderland-start .h5p-personality-quiz-title-card-wrapper { gap:14px; }
+  .wonderland-start .h5p-personality-quiz-title,
+  .wonderland-result > h2 { width:calc(100% + 32px); padding:19px 14px !important; }
+  .wonderland-start .wonderland-intro {padding:10px;}
+}
+</style>
+
+<style id="growthstory-wonderland-dashboard-navigation">
+.wonderland-result-shell .h5p-personality-quiz-retake-button-wrapper {
+  align-items:center; flex-wrap:wrap; gap:12px;
+}
+.wonderland-result-shell .wonderland-dashboard-link {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  box-sizing:border-box; min-height:44px; padding:11px 22px;
+  border:1px solid var(--wonder-gold); border-radius:999px;
+  background:var(--wonder-cream); color:var(--wonder-burgundy);
+  font:inherit; font-size:16px; font-weight:700; line-height:1.25;
+  text-decoration:none; transition:background-color .15s,color .15s;
+}
+.wonderland-result-shell .wonderland-dashboard-icon {
+  font-family:Arial,sans-serif; font-size:23px; line-height:1;
+}
+.wonderland-result-shell:has(.wonderland-alice) .wonderland-dashboard-link { color:var(--wonder-navy); }
+.wonderland-result-shell .wonderland-dashboard-link:hover { background:var(--wonder-rose); color:var(--wonder-wine); }
+.wonderland-result-shell:has(.wonderland-alice) .wonderland-dashboard-link:hover {
+  background:var(--wonder-neutral); color:var(--wonder-navy);
+}
+.wonderland-result-shell .wonderland-dashboard-link:focus-visible { outline:3px solid var(--wonder-gold); outline-offset:3px; }
+@media(max-width:480px) {
+  .wonderland-result-shell .h5p-personality-quiz-retake-button-wrapper { flex-direction:column; gap:10px; }
+  .wonderland-result-shell .wonderland-dashboard-link,
+  .wonderland-result-shell .h5p-personality-quiz-retake-button { width:min(100%,240px); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .wonderland-result-shell .wonderland-dashboard-link { transition:none; }
+}
+</style>
+<script id="growthstory-wonderland-dashboard-navigation-script">
+(function(){
+  'use strict';
+  function addDashboardLink(){
+    document.querySelectorAll('.wonderland-result-shell .h5p-personality-quiz-retake-button-wrapper').forEach(function(wrapper){
+      if(wrapper.querySelector('.wonderland-dashboard-link')) return;
+      var link=document.createElement('a');
+      link.className='wonderland-dashboard-link';
+      link.href='index.html';
+      var icon=document.createElement('span');
+      icon.className='wonderland-dashboard-icon';
+      icon.setAttribute('aria-hidden','true');
+      icon.textContent='⌂';
+      link.appendChild(icon);
+      link.appendChild(document.createTextNode('Back to Dashboard'));
+      wrapper.appendChild(link);
+    });
+  }
+  function init(){
+    addDashboardLink();
+    new MutationObserver(addDashboardLink).observe(document.body,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+  else init();
+})();
+</script>
+</body>
 </html>
