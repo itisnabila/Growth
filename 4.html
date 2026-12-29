@@ -20,9 +20,10 @@ dialog{background:var(--paper);color:var(--ink);padding:0;width:min(1100px,calc(
 @page{size:A4;margin:14mm}
 @media print{body{background:white;color:#111;font-size:10pt;line-height:1.38}main{max-width:none;padding:0}.header-inner,footer,.progress-card,.toolbar,.review-row,.enlarge,.complete,dialog,.topic-status,.chevron,.instruction{display:none!important}header{border:0}.intro{padding:0 0 12pt}h1{font-size:26pt}h2{font-size:17pt}h3{font-size:13pt} .topics{display:block}.topic,.topic[open] summary{box-shadow:none;border:0;border-radius:0}.topic{margin-bottom:14pt;break-inside:auto}.topic summary{padding:10pt 0 5pt;min-height:0;break-after:avoid;display:block}.topic-body{display:block!important;padding:0}.topic:not([open])::details-content{display:block!important;content-visibility:visible!important;height:auto!important}.definition{padding:8pt 10pt;background:#f2f2f2}.diagram{margin:9pt auto;max-width:100%;break-inside:avoid}.diagram-button{border:0;background:white;padding:0;display:block}.diagram img{width:100%;height:auto;max-height:143mm;object-fit:contain}.notes-list div{padding:5pt 0;break-inside:avoid}.comparison-scroll{overflow:visible;break-inside:avoid}.comparison-scroll table{min-width:0!important;font-size:9pt}.comparison-scroll th,.comparison-scroll td{padding:6pt}.extra{padding:8pt!important;background:white}.subsection{break-inside:auto}h3{break-after:avoid}.note{font-size:9pt}}
 </style>
+<link rel="stylesheet" href="growthstory-design.css">
 </head>
-<body>
-<header><div class="header-inner"><a class="brand" href="index.html">GrowthStory</a><nav aria-label="Lesson navigation"><a class="btn" href="3.html">← Previous</a><a class="btn" href="index.html">Dashboard</a><a class="btn primary" href="5.html">Next →</a></nav></div></header>
+<body class="gs-custom gs-activity-4">
+<header class="gs-header"><div class="gs-header-inner"><a class="gs-brand" href="index.html">GrowthStory</a><nav class="gs-nav" aria-label="Activity navigation"><a class="gs-nav-link" href="3.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="5.html">Next →</a></nav></div></header>
 <main>
 <div class="intro"><p class="activity-label">Activity 4</p><h1>Growth – Key Concepts</h1><p class="instruction">Select a topic to expand the notes.</p></div>
 <section class="progress-card" aria-label="Review progress"><div class="progress-top"><span>Review progress</span><span class="progress-text" id="progress-text" role="status" aria-live="polite">0 of 4 topics reviewed · 0%</span></div><progress id="progress" value="0" max="4" aria-label="Topics reviewed"></progress><p class="storage-note" id="storage-note">Review progress is saved in this browser when storage is available.</p></section>
@@ -79,9 +80,9 @@ dialog{background:var(--paper);color:var(--ink);padding:0;width:min(1100px,calc(
 <div class="review-row"><label><input type="checkbox" data-review="plants"> <span>Mark as reviewed</span></label></div>
 </div></details>
 </div>
-<div class="complete" id="completion" hidden><div><h2>Review complete!</h2><p>You are ready to practise what you have learned.</p></div><a class="btn primary" href="5.html">Continue to Activity 5 →</a></div>
+<div class="complete" id="completion" hidden><div><h2>Review complete!</h2><p>You are ready to practise what you have learned.</p></div><a class="btn primary gs-nav-link gs-next" href="5.html">Next →</a></div>
 </main>
-<footer><nav aria-label="Lesson navigation at end"><a class="btn" href="3.html">← Previous</a><a class="btn" href="index.html">Dashboard</a><a class="btn primary" href="5.html">Next →</a></nav></footer>
+<footer class="gs-footer"><nav class="gs-nav" aria-label="Bottom activity navigation"><a class="gs-nav-link" href="3.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="5.html">Next →</a></nav></footer>
 <dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><h2 id="viewer-title">Scientific diagram</h2><button class="btn" id="close-viewer" type="button" autofocus>Close ✕</button></div><div class="viewer-controls"><button class="btn" id="zoom-out" type="button" aria-label="Zoom out">−</button><button class="btn" id="fit" type="button">Fit</button><button class="btn" id="zoom-in" type="button" aria-label="Zoom in">+</button><span class="zoom-status" id="zoom-status" aria-live="polite"></span></div><div class="viewer-scroll" tabindex="0" role="region" aria-label="Enlarged diagram, scroll to see all labels"><img id="large-image" alt=""></div></dialog>
 <script>
 (()=>{'use strict';

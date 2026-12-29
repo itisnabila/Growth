@@ -8,8 +8,9 @@
 /* Activity 6: the entire chart stays untouched; answer targets sit below it. */
 .graph-inner{min-width:720px}.graph-scroll{padding:0}.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:none;margin:16px 0 0;padding:0}.legend-item{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}.sample-wrap{display:flex;justify-content:center;align-items:center;min-height:42px}.target{min-height:54px;height:100%}.target:not(.filled){color:#625570;font-weight:550}.label.curve{min-height:44px}.target[aria-disabled=true]{cursor:default}.target[aria-disabled=true]:focus-visible{outline:3px solid var(--burgundy)}
 @media(max-width:520px){.legend{grid-template-columns:1fr;gap:9px}.legend-item{grid-template-columns:56px minmax(0,1fr);gap:8px}.sample-wrap svg{width:52px}.target{min-height:48px}.graph-inner{min-width:680px}.bank{gap:6px}.label{font-size:.88rem}.head nav .btn{font-size:.85rem}}
-</style></head><body>
-<header><div class="shell head"><a class="brand" href="index.html">GrowthStory</a><nav aria-label="Activity navigation"><a class="btn" href="5.html">← Previous</a><a class="btn" href="index.html">Dashboard</a><a class="btn" href="7.html">Next →</a></nav></div></header>
+</style><link rel="stylesheet" href="growthstory-design.css">
+</head><body class="gs-custom gs-activity-6">
+<header class="gs-header"><div class="gs-header-inner"><a class="gs-brand" href="index.html">GrowthStory</a><nav class="gs-nav" aria-label="Activity navigation"><a class="gs-nav-link" href="5.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="7.html">Next →</a></nav></div></header>
 <main class="shell">
 <div class="intro"><p class="eyebrow">Activity 6</p><h1>Allometric Growth</h1><p class="instruction">Drag each label to its matching growth curve, then click Check. You can also select a label, then select a box.</p></div>
 <section class="card" aria-label="Practice progress"><div class="stats"><div class="stat"><span>Best score</span><strong id="best">—</strong></div><div class="stat"><span>Latest score</span><strong id="latest">—</strong></div><div class="stat"><span>Attempts</span><strong id="attempts">0</strong></div></div><p id="earned" class="earned" hidden>✓ Activity completed</p><p id="storage" class="storage" hidden>Progress cannot be saved in this browser.</p></section>
@@ -79,9 +80,9 @@
 
 
 </g></svg></div></div><div class="legend" id="curves" aria-label="Curve drop targets"></div>
-<div class="controls"><a class="btn" href="4.html">Review notes</a><div class="actions"><button class="btn" id="new">Restart exercise</button><a class="btn primary" id="nextComplete" href="7.html" hidden>Next activity →</a><button class="btn primary" id="check" disabled>Check</button><button class="btn primary" id="retry" hidden>Try again</button></div></div>
+<div class="controls"><a class="btn" href="4.html">Review notes</a><div class="actions"><button class="btn" id="new">Restart exercise</button><a class="btn primary gs-nav-link gs-next" id="nextComplete" href="7.html" hidden>Next →</a><button class="btn primary" id="check" disabled>Check</button><button class="btn primary" id="retry" hidden>Try again</button></div></div>
 <div class="feedback" id="feedback" role="status" aria-live="polite" hidden><h2 id="result"></h2><p id="message"></p></div></section>
-</main><footer class="shell"><nav aria-label="Bottom navigation"><a class="btn" href="5.html">← Previous</a><a class="btn" href="index.html">Dashboard</a><a class="btn" href="7.html">Next →</a></nav></footer>
+</main><footer class="gs-footer"><nav class="gs-nav" aria-label="Bottom activity navigation"><a class="gs-nav-link" href="5.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="7.html">Next →</a></nav></footer>
 <script>
 'use strict';
 const labels=['Lymphoid tissue', 'Brain and head', 'General body growth', 'Reproductive organs'];

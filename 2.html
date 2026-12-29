@@ -479,14 +479,17 @@ H5P.RequestQueue=function(n,t){function e(e){t.call(this),this.processingQueue=!
 })();
 </script>
 
-    </head>
-    <body>
+    <link rel="stylesheet" href="growthstory-design.css">
+</head>
+    <body class="gs-warmup gs-activity-2">
+<header class="gs-header"><div class="gs-header-inner"><a class="gs-brand" href="index.html">GrowthStory</a><nav class="gs-nav" aria-label="Activity navigation"><a class="gs-nav-link" href="1.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="3.html">Next →</a></nav></div></header>
         <div style="margin: 20px 20px;display: flex; justify-content: center;">
             <div
                 style="max-width:1100px;"
                 class="h5p-content lag" data-content-id="2140290274"></div>        
         </div>        
-    </body>
+    <footer class="gs-footer"><nav class="gs-nav" aria-label="Bottom activity navigation"><a class="gs-nav-link" href="1.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="3.html">Next →</a></nav></footer>
+</body>
 </html>
 <style id="growthstory-plant-question-theme">
 /* Match the existing opening and result cards. Only active quiz questions
@@ -745,9 +748,14 @@ body { background: #e7eee1; min-height: 100vh; }
       icon.className='botanical-dashboard-icon';
       icon.setAttribute('aria-hidden','true');
       icon.textContent='\u2302';
-      link.appendChild(icon);
-      link.appendChild(document.createTextNode('Back to Dashboard'));
+      
+      link.appendChild(document.createTextNode('Dashboard'));
       wrapper.appendChild(link);
+      var next = document.createElement('a');
+      next.className = 'gs-result-next';
+      next.href = '3.html';
+      next.textContent = 'Next →';
+      wrapper.appendChild(next);
     });
   }
   function init(){

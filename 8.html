@@ -12,9 +12,10 @@
 @media(max-width:460px){.grid{margin-inline:0}.grid-wrap{padding-bottom:10px}.cell input{font-size:16px}.head nav .btn{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="growthstory-design.css">
 </head>
-<body>
-<header><div class="shell head"><a class="brand" href="index.html">GrowthStory</a><nav aria-label="Activity navigation"><a class="btn" href="7.html">← Previous</a><a class="btn" href="index.html">Dashboard</a></nav></div></header>
+<body class="gs-custom gs-activity-8">
+<header class="gs-header"><div class="gs-header-inner"><a class="gs-brand" href="index.html">GrowthStory</a><nav class="gs-nav" aria-label="Activity navigation"><a class="gs-nav-link" href="7.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a></nav></div></header>
 <main class="shell">
 <div class="intro"><p class="eyebrow">Activity 8</p><h1>Growth Crossword</h1><p class="instruction">Complete the crossword puzzle using the clues provided.</p></div>
 <section class="card" aria-label="Practice progress"><div class="stats"><div class="stat"><span>Best score</span><strong id="best">—</strong></div><div class="stat"><span>Latest score</span><strong id="latest">—</strong></div><div class="stat"><span>Attempts</span><strong id="attempts">0</strong></div></div><p id="earned" class="earned" hidden>✓ Activity completed</p><p id="storage" class="storage" hidden>Progress cannot be saved in this browser.</p></section>
@@ -26,11 +27,11 @@
 <section class="selected-clue" aria-labelledby="selectedTitle"><div class="topline"><h2 id="selectedTitle"></h2><button class="btn" id="hint" aria-expanded="false" aria-controls="hintText">Hint</button></div><p id="selectedText"></p><p class="hint-box" id="hintText" hidden></p></section>
 <div class="controls"><span class="small" id="filled" aria-live="polite"></span><div class="actions"><button class="btn primary" id="check" disabled>Check</button><button class="btn" id="restart">Restart exercise</button><a class="btn" href="4.html">Review notes</a></div></div>
 <div class="feedback" id="feedback" role="status" hidden><h2 id="feedbackTitle"></h2><p id="feedbackText"></p><div class="actions" style="margin-top:12px"><button class="btn primary" id="retry">Try again</button></div></div>
-<section class="complete feedback" id="complete" aria-label="Completion" tabindex="-1" hidden><strong>11/11</strong><h2>Crossword completed!</h2><p>Excellent work! You have successfully completed the Growth Crossword.</p><div class="actions"><button class="btn primary" id="practice">Practise again</button><a class="btn" href="index.html">Return to dashboard</a></div></section>
+<section class="complete feedback" id="complete" aria-label="Completion" tabindex="-1" hidden><strong>11/11</strong><h2>Crossword completed!</h2><p>Excellent work! You have successfully completed the Growth Crossword.</p><div class="actions"><button class="btn primary" id="practice">Practise again</button><a class="btn gs-nav-link" href="index.html">Dashboard</a></div></section>
 <div class="clue-columns"><section aria-labelledby="acrossTitle"><h2 id="acrossTitle">Across</h2><div class="clue-list" id="across"></div></section><section aria-labelledby="downTitle"><h2 id="downTitle">Down</h2><div class="clue-list" id="down"></div></section></div>
 </section>
 </main>
-<footer class="shell"><nav aria-label="Lesson navigation"><a class="btn" href="7.html">← Previous</a><a class="btn" href="index.html">Dashboard</a></nav></footer>
+<footer class="gs-footer"><nav class="gs-nav" aria-label="Bottom activity navigation"><a class="gs-nav-link" href="7.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a></nav></footer>
 <dialog class="confirm" id="restartDialog"><h2>Restart exercise?</h2><p>Your current crossword will be cleared. Your best score, latest score, attempts and completed status will be kept.</p><div class="actions"><button class="btn" id="cancelRestart">Cancel</button><button class="btn primary" id="confirmRestart">Restart exercise</button></div></dialog>
 <script>
 "use strict";

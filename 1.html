@@ -78,8 +78,10 @@ H5P.RequestQueue=function(n,t){function e(e){t.call(this),this.processingQueue=!
   }
 }
 </style>
-    </head>
-    <body>
+    <link rel="stylesheet" href="growthstory-design.css">
+</head>
+    <body class="gs-warmup gs-activity-1">
+<header class="gs-header"><div class="gs-header-inner"><a class="gs-brand" href="index.html">GrowthStory</a><nav class="gs-nav" aria-label="Activity navigation"><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="2.html">Next →</a></nav></div></header>
         <div style="margin: 20px 20px;display: flex; justify-content: center;">
             <div
                 style="max-width:1100px;"
@@ -408,9 +410,14 @@ body { background: #f5e9e7; }
       icon.className='wonderland-dashboard-icon';
       icon.setAttribute('aria-hidden','true');
       icon.textContent='⌂';
-      link.appendChild(icon);
-      link.appendChild(document.createTextNode('Back to Dashboard'));
+      
+      link.appendChild(document.createTextNode('Dashboard'));
       wrapper.appendChild(link);
+      var next = document.createElement('a');
+      next.className = 'gs-result-next';
+      next.href = '2.html';
+      next.textContent = 'Next →';
+      wrapper.appendChild(next);
     });
   }
   function init(){
@@ -421,5 +428,6 @@ body { background: #f5e9e7; }
   else init();
 })();
 </script>
+<footer class="gs-footer"><nav class="gs-nav" aria-label="Bottom activity navigation"><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="2.html">Next →</a></nav></footer>
 </body>
 </html>

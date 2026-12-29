@@ -1,0 +1,77 @@
+/* GrowthStory V2.0 — shared typography and lesson navigation.
+   The personality-quiz themes, scientific diagrams and exercise engines retain their original styles. */
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
+:root {
+  --gs-heading: "Lexend", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gs-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gs-ink: #30483f; --gs-muted: #576b60; --gs-green: #305c49;
+  --gs-ivory: #f7f4ed; --gs-paper: #fffdfa; --gs-line: #d9ded2;
+}
+body {font-family:var(--gs-body)!important;}
+h1,h2,h3,h4,.brand,.gs-brand {font-family:var(--gs-heading)!important;font-weight:600;}
+h1 {font-weight:600!important;letter-spacing:-.025em!important;line-height:1.16!important;}
+h2,h3,h4 {letter-spacing:-.015em;}
+button,input,select,textarea {font-family:var(--gs-body);}
+.btn,.action,.gs-nav-link,.gs-brand {font-family:var(--gs-heading)!important;font-weight:500;}
+strong,b {font-weight:700;}
+em,i {font-style:italic;}
+/* The small, fixed SVG label boxes and graph annotations are intentionally unchanged. */
+@media screen {
+  body.gs-custom {font-size:17px;line-height:1.6;}
+  .gs-custom h1 {font-size:clamp(30px,4.5vw,46px);}
+  .gs-custom .instruction,.gs-custom .instructions,.gs-custom .subtitle,.gs-custom .topic-body,.gs-custom .clue {font-family:var(--gs-body)!important;}
+  .gs-custom .instruction,.gs-custom .instructions,.gs-custom .topic-body {font-size:17px;}
+  .gs-custom .topic-body {line-height:1.6;}
+  .gs-custom .cell,.gs-custom .cell input {font-family:var(--gs-heading)!important;font-weight:600;}
+  .gs-custom .comparison thead th {font-family:var(--gs-heading)!important;font-weight:600;}
+  .gs-custom .comparison td,.gs-custom .comparison tbody th {font-family:var(--gs-body)!important;}
+  .gs-custom .clue {font-size:1rem;}
+}
+/* Same navigation markup and button appearance on every activity. */
+.gs-header {display:block!important;position:relative!important;box-sizing:border-box;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;border-bottom:1px solid var(--gs-line)!important;background:var(--gs-ivory)!important;color:var(--gs-ink)!important;}
+.gs-header-inner {box-sizing:border-box;width:100%;max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.gs-brand {color:var(--gs-green)!important;font-size:21px!important;line-height:1.2!important;font-weight:600!important;letter-spacing:-.035em!important;text-decoration:none!important;display:inline-flex;align-items:center;min-height:44px;}
+.gs-header .gs-nav,.gs-footer .gs-nav {display:flex!important;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;min-width:0;margin:0;padding:0;}
+.gs-nav-link,.gs-result-next,.wonderland-dashboard-link,.botanical-dashboard-link {box-sizing:border-box!important;display:inline-flex!important;justify-content:center!important;align-items:center!important;min-height:44px!important;max-width:100%;gap:6px;padding:10px 15px!important;border:1px solid #a9b8a8!important;border-radius:9px!important;background:var(--gs-paper)!important;color:var(--gs-green)!important;font-family:var(--gs-heading)!important;font-size:14px!important;font-weight:500!important;text-decoration:none!important;line-height:1.25!important;white-space:nowrap;transition:background-color .15s,color .15s;}
+.gs-nav-link:hover,.wonderland-dashboard-link:hover,.botanical-dashboard-link:hover {background:#e6eee3!important;color:var(--gs-green)!important;}
+.gs-nav-link.gs-next,.gs-result-next {background:var(--gs-green)!important;color:#fff!important;border-color:var(--gs-green)!important;}
+.gs-nav-link.gs-next:hover,.gs-result-next:hover {background:#244c3b!important;color:#fff!important;}
+.gs-nav-link:focus-visible,.gs-brand:focus-visible,.gs-result-next:focus-visible,.wonderland-dashboard-link:focus-visible,.botanical-dashboard-link:focus-visible {outline:3px solid #668b73!important;outline-offset:3px!important;}
+.gs-footer {box-sizing:border-box;max-width:1120px!important;margin:0 auto!important;padding:20px 24px 32px!important;display:block!important;width:100%!important;}
+.gs-footer .gs-nav {justify-content:flex-end!important;border-top:1px solid var(--gs-line);padding-top:16px!important;}
+.gs-footer .gs-save-row {display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--gs-muted);margin-top:15px;}
+.gs-nav-link[hidden],.gs-result-next[hidden] {display:none!important;}
+/* H5P warm-ups: scope overrides to the personality quiz; preserve H5P icon fonts. */
+.gs-warmup .h5p-personality-quiz-container,.gs-warmup .h5p-personality-quiz,.gs-warmup .h5p-personality-quiz-personality,.gs-warmup .h5p-personality-quiz-question,.gs-warmup .h5p-personality-quiz-container p,.gs-warmup .h5p-personality-quiz-container li,.gs-warmup .h5p-personality-quiz-personality p {font-family:var(--gs-body)!important;}
+.gs-warmup .h5p-personality-quiz-title,.gs-warmup .h5p-personality-quiz-question-text,.gs-warmup .h5p-personality-quiz-personality h2,.gs-warmup .h5p-personality-quiz-personality h3,.gs-warmup .h5p-personality-quiz-start-button,.gs-warmup .h5p-personality-quiz-retake-button,.gs-warmup .h5p-personality-quiz-image-answer-button {font-family:var(--gs-heading)!important;font-weight:600!important;}
+.gs-warmup .h5p-personality-quiz-container p {line-height:1.6;}
+.gs-warmup .h5p-personality-quiz-image-answer-button {font-family:var(--gs-body)!important;font-weight:600!important;}
+.gs-warmup .wonderland-dashboard-icon,.gs-warmup .botanical-dashboard-icon {display:none!important;}
+.gs-warmup .h5p-personality-quiz-retake-button-wrapper {gap:10px!important;flex-wrap:wrap!important;justify-content:center;}
+/* Dashboard: same established palette and button style, with eight existing links. */
+body.gs-dashboard {margin:0!important;padding:0!important;background:var(--gs-ivory)!important;color:var(--gs-ink)!important;font:17px/1.6 var(--gs-body)!important;}
+.gs-dashboard *:not(svg):not(svg *) {font-family:inherit;}
+.gs-dashboard .container {max-width:1120px;margin:0 auto;padding:42px 24px 28px;}
+.gs-dashboard h1 {font-family:var(--gs-heading)!important;font-size:clamp(32px,5vw,48px);color:var(--gs-ink);text-align:left;}
+.gs-dashboard .subtitle {text-align:left;color:var(--gs-muted);margin-bottom:25px;}
+.gs-dashboard .grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.gs-dashboard .card {min-width:0;display:flex;flex-direction:column;text-align:left;align-items:flex-start;padding:20px;border:1px solid var(--gs-line);border-radius:15px;box-shadow:0 3px 12px #30483f09;background:var(--gs-paper);transition:background .15s;}
+.gs-dashboard .card:hover {transform:none;box-shadow:0 3px 12px #30483f12;}
+.gs-dashboard .activity-kicker {color:var(--gs-muted);font-size:14px;font-weight:600;margin:0 0 8px;}
+.gs-dashboard .card h2 {font-family:var(--gs-heading)!important;color:var(--gs-ink);font-size:19px;line-height:1.3;margin:0 0 18px;flex:1;}
+.gs-dashboard .card .gs-nav-link {margin-top:auto;background:var(--gs-green)!important;color:white!important;width:100%;}
+.gs-dashboard footer {font-family:var(--gs-body)!important;margin-top:30px;font-size:14px;color:var(--gs-muted);text-align:left;}
+@media (max-width:1000px) {.gs-dashboard .grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:720px) {
+ .gs-header-inner{padding:10px 16px;gap:4px;}
+ .gs-brand{min-height:35px;font-size:20px!important;}
+ .gs-header .gs-nav,.gs-footer .gs-nav{width:100%;justify-content:flex-start!important;gap:6px;}
+ .gs-header .gs-nav .gs-nav-link,.gs-footer .gs-nav .gs-nav-link{flex:1 1 auto;min-width:0;padding-inline:8px!important;font-size:13px!important;}
+ .gs-footer{padding:16px 16px 24px!important;}
+ .gs-dashboard .container{padding:26px 16px;}
+ .gs-dashboard .card{padding:15px;}
+ .gs-dashboard .card h2{font-size:17px;}
+}
+@media(max-width:390px){.gs-dashboard .grid{grid-template-columns:1fr;}}
+@media print {.gs-header,.gs-footer{display:none!important;}}
+@media(prefers-reduced-motion:reduce){.gs-nav-link,.gs-result-next,.gs-dashboard .card{transition:none!important;}}

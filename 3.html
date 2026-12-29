@@ -22,9 +22,10 @@ body:has(.discovery-popup[open]){overflow:hidden}
 .popup-unlocked{background:var(--sage);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-weight:650;font-size:14px}
 .discovery-popup .btn{width:100%;min-height:48px;font-size:16px}
 </style>
+<link rel="stylesheet" href="growthstory-design.css">
 </head>
-<body>
-<header><a class="brand" href="https://itisnabila.github.io/Growth/index.html">GrowthStory</a><nav class="nav" aria-label="Activity navigation"><a href="https://itisnabila.github.io/Growth/2.html">← Previous</a><a href="https://itisnabila.github.io/Growth/index.html">Dashboard</a><a href="https://itisnabila.github.io/Growth/4.html">Next →</a></nav></header>
+<body class="gs-custom gs-activity-3">
+<header class="gs-header"><div class="gs-header-inner"><a class="gs-brand" href="index.html">GrowthStory</a><nav class="gs-nav" aria-label="Activity navigation"><a class="gs-nav-link" href="2.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="4.html">Next →</a></nav></div></header>
 <main>
 <section class="hero"><div><p class="eyebrow">Activity 3</p><h1>Growth Word Hunt</h1><p class="subtitle">Discover the language of growth.</p></div><div class="topics"><span class="topic">Human growth</span><span class="topic">Plant growth</span><span class="topic">Growth curves</span></div></section>
 <section class="panel" aria-label="Word hunt puzzle">
@@ -33,10 +34,10 @@ body:has(.discovery-popup[open]){overflow:hidden}
 <aside class="word-panel"><div class="section-head"><h2>Word List</h2><span class="small" id="wordCount">0 / 11</span></div><ul class="word-list" id="wordList"></ul><p class="tip">DRY MASS appears as DRYMASS in the grid.</p></aside></div>
 <div class="toolbar"><div class="stats"><strong id="counter">0 of 11 found</strong><span id="hintsUsed">Hints: 0</span></div><div class="controls"><button class="btn primary" id="hint">Show Hint</button><button class="btn" id="reset">Reset</button><button class="btn" id="sound" aria-pressed="false">Sound: Off</button></div></div>
 <div class="progress" role="progressbar" aria-label="Words found" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0"><span id="bar" style="width:0%"></span></div>
-<section class="completion" id="completion" hidden tabindex="-1"><p class="eyebrow">Activity complete</p><h2>Well done, Growth Explorer!</h2><p>You have discovered all 11 terms. Review your collection to reinforce what you learned.</p><div class="results"><div class="metric"><strong>11/11</strong><span>Words found</span></div><div class="metric"><strong id="finishHints"></strong><span>Hints used</span></div></div><div class="controls"><button class="btn primary" id="review">Review vocabulary</button><button class="btn" id="again">Play again</button><a class="btn" href="https://itisnabila.github.io/Growth/index.html">Dashboard</a><a class="btn" href="https://itisnabila.github.io/Growth/4.html">Next activity →</a></div></section>
+<section class="completion" id="completion" hidden tabindex="-1"><p class="eyebrow">Activity complete</p><h2>Well done, Growth Explorer!</h2><p>You have discovered all 11 terms. Review your collection to reinforce what you learned.</p><div class="results"><div class="metric"><strong>11/11</strong><span>Words found</span></div><div class="metric"><strong id="finishHints"></strong><span>Hints used</span></div></div><div class="controls"><button class="btn primary" id="review">Review vocabulary</button><button class="btn" id="again">Play again</button><a class="btn gs-nav-link" href="index.html">Dashboard</a><a class="btn gs-nav-link gs-next" href="4.html">Next →</a></div></section>
 </section>
 <section class="panel collection" id="collection" tabindex="-1"><div class="section-head"><div><h2>My Growth Collection</h2><p class="small">Discover a term to unlock its explanation. Select an unlocked card to revisit it.</p></div><strong id="unlockCount" class="small">0 of 11 unlocked</strong></div><div class="collection-grid" id="cards"></div><article class="discovery" id="collectionDetail" hidden><p class="eyebrow">Vocabulary review</p><h3 id="reviewTitle"></h3><p id="reviewText"></p></article></section>
-</main><footer><span>GrowthStory</span><span id="saveStatus">Progress saved on this browser.</span></footer>
+</main><footer class="gs-footer"><nav class="gs-nav" aria-label="Bottom activity navigation"><a class="gs-nav-link" href="2.html">← Previous</a><a class="gs-nav-link" href="index.html">Dashboard</a><a class="gs-nav-link gs-next" href="4.html">Next →</a></nav><div class="gs-save-row"><span>GrowthStory</span><span id="saveStatus">Progress saved on this browser.</span></div></footer>
 <dialog class="discovery-popup" id="discoveryPopup" aria-labelledby="popupTitle" aria-describedby="popupDefinition popupConfirmation">
 <p class="popup-count" id="popupCount"></p>
 <div class="popup-check" aria-hidden="true">✓</div>
