@@ -74,9 +74,16 @@ main,footer{padding-inline:10px}.header-nav .nav{font-size:11px}.parameters{colu
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+.lesson-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:20px 30px;color:var(--muted);font-size:14px}
+.lesson-footer #storage-note{font-size:14px;flex:1 1 180px;margin:0;text-align:left}
+.back-top{margin-left:auto;white-space:nowrap}
+@media print{.lesson-footer{display:none!important}}
+</style>
 </head>
 <body class="gs-custom gs-activity-4">
-<header class="top"><div class="brand">GrowthStory <small>Activity 4</small></div><nav class="header-nav" aria-label="Lesson navigation"><a class="nav" href="3.html">← Previous</a><a class="nav" href="index.html">Dashboard</a><a class="nav next" href="5.html">Next →</a></nav></header>
+<header class="top" id="top" tabindex="-1"><div class="brand">GrowthStory <small>Activity 4</small></div><nav class="header-nav" aria-label="Lesson navigation"><a class="nav" href="3.html">← Previous</a><a class="nav" href="index.html">Dashboard</a><a class="nav next" href="5.html">Next →</a></nav></header>
 <main>
 <div class="intro"><h1>Growth – Key Concepts</h1><p class="instruction">Select a topic to expand the notes.</p></div>
 <section class="progress-card" aria-label="Review progress"><div class="progress-top"><span>Review progress</span><span class="progress-text" id="progress-text" role="status" aria-live="polite">0 of 4 topics reviewed · 0%</span></div><progress id="progress" value="0" max="4" aria-label="Topics reviewed"></progress></section>
@@ -135,7 +142,7 @@ main,footer{padding-inline:10px}.header-nav .nav{font-size:11px}.parameters{colu
 </div>
 <div class="complete" id="completion" hidden><div><h2>Review complete!</h2><p>You are ready to practise what you have learned.</p></div><a class="btn primary" href="5.html">Continue to Activity 5 →</a></div>
 </main>
-<footer><p class="storage-note" id="storage-note" role="status">Progress saved on this browser.</p></footer>
+<footer class="lesson-footer"><p class="storage-note" id="storage-note" role="status">Progress saved on this browser.</p><button type="button" class="btn back-top">Back to top ↑</button></footer>
 <dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><h2 id="viewer-title">Scientific diagram</h2><button class="btn" id="close-viewer" type="button" autofocus>Close ✕</button></div><div class="viewer-controls"><button class="btn" id="zoom-out" type="button" aria-label="Zoom out">−</button><button class="btn" id="fit" type="button">Fit</button><button class="btn" id="zoom-in" type="button" aria-label="Zoom in">+</button><span class="zoom-status" id="zoom-status" aria-live="polite"></span></div><div class="viewer-scroll" tabindex="0" role="region" aria-label="Enlarged diagram, scroll to see all labels"><img id="large-image" alt=""></div></dialog>
 <script>
 (()=>{'use strict';
@@ -163,5 +170,8 @@ window.addEventListener('afterprint',()=>{if(printState){panels.forEach((p,i)=>p
 })();
 </script>
 <script>if(location.protocol==='file:')document.querySelectorAll('header a, #completion a').forEach(a=>a.href='https://itisnabila.github.io/Growth/'+a.getAttribute('href'));</script>
+<script>
+document.querySelector('.back-top').addEventListener('click',e=>{e.preventDefault();const top=document.getElementById('top');top.focus({preventScroll:true});top.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
+</script>
 </body>
 </html>
